@@ -1,0 +1,6 @@
+---
+- name: Retrieve managed host kernel version
+  hosts: "{{ TARGET_HOST | default('all') }}"
+  gather_facts: false
+  roles:
+    - kernel_version
